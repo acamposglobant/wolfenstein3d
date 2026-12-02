@@ -11,13 +11,13 @@
 | Phase | Name | Total Tasks | Done | In Progress | Todo | % Complete |
 |---|---|---|---|---|---|---|
 | 0 | Preparation & Solution Setup | 4 | 4 | 0 | 0 | 100% |
-| 1 | Binary Asset Pipeline (`Wolf3D.Assets`) | 10 | 9 | 0 | 1 | 90% |
+| 1 | Binary Asset Pipeline (`Wolf3D.Assets`) | 10 | 10 | 0 | 0 | 100% |
 | 2 | Platform Abstraction (`Wolf3D.Platform`) | 8 | 0 | 0 | 8 | 0% |
 | 3 | Software Raycasting Renderer (`Wolf3D.Renderer`) | 8 | 0 | 0 | 8 | 0% |
 | 4 | Gameplay Simulation & AI (`Wolf3D.Simulation`) | 10 | 0 | 0 | 10 | 0% |
 | 5 | Menus, Savegames & Demo Parity (`Wolf3D.App`) | 8 | 0 | 0 | 8 | 0% |
 | 6 | Verification & Hardening | 6 | 0 | 0 | 6 | 0% |
-| **Total** | | **54** | **13** | **0** | **41** | **24.1%** |
+| **Total** | | **54** | **14** | **0** | **40** | **25.9%** |
 
 ---
 
@@ -43,7 +43,7 @@
 | W3D-011 | 1 | AUDIOT/AUDIOHED parser | `WOLFSRC/ID_CA.C` | `Wolf3D.Assets` | AdLib SFX + IMF music chunks indexed; PC speaker data parsed | `feat/W3D-011-audio-parser` | #9 | #61 | [x] Done |
 | W3D-012 | 1 | Audio header enums (AUDIOWL6.H) | `WOLFSRC/AUDIOWL6.H` | `Wolf3D.Assets` | Sound/music indices match legacy enum values | `feat/W3D-012-audio-enums` | #10 | #62 | [x] Done |
 | W3D-013 | 1 | Graphics header enums (GFXE_WL6.H) | `WOLFSRC/GFXE_WL6.H` | `Wolf3D.Assets` | PIC/Sprite lump indices match legacy constants | `feat/W3D-013-gfx-enums` | #11 | #63 | [x] Done |
-| W3D-014 | 1 | Asset integration tests on real .WL6 data | `WOLFSRC/ID_CA.C` | `Wolf3D.Assets` | Decompressed sizes match headers byte-for-byte (plan §6) | `feat/W3D-014-asset-integration-tests` | #12 | — | [ ] Todo |
+| W3D-014 | 1 | Asset integration tests on real .WL6 data | `WOLFSRC/ID_CA.C` | `Wolf3D.Assets` | Decompressed sizes match headers byte-for-byte (plan §6) | `feat/W3D-014-asset-integration-tests` | #12 | #64 | [x] Done |
 
 ## Phase 2 — Platform Abstraction
 
