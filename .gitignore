@@ -10,20 +10,45 @@ artifacts/
 *.user
 *.suo
 
-## User-supplied game data (never commit — see migration plan Phase 0)
-assets/*.WL1
-assets/*.WL6
-assets/*.SOD
-assets/*.SDM
-assets/*.MAP
-assets/*.EGA
-assets/*.VGA
-assets/*.AUDIO
-assets/*.TXT
+## Proprietary game data (never commit — see migration plan Phase 0)
+## Original 1992 id Software data archives — anywhere in the tree
+*.WL1
+*.WL6
+*.SOD
+*.SDM
+*.SD1
+*.SD2
+*.SD3
+*.EGA
+*.VGA
+*.AUDIO
+*.MAPHEAD
+*.MAPTEMP
+*.AUDIOHED
+*.AUDIOT
+*.VGADICT
+*.VGAHEAD
+*.VGAGRAPH
+## Savegames & user config
+SAVEGAM*
+CONFIG.*
+## Legacy lump/map data files
+*.MAP
+assets/
 
 ## OS
 Thumbs.db
 .DS_Store
+
+## Legacy Borland/DOS build artifacts (never commit)
+*.EXE
+*.OBJ
+*.IDE
+*.OBR
+*.DSK
+*.PRJ
+*.DSW
+*.~DE
 
 ## Glob.AI / Coda local tooling
 .coda/
