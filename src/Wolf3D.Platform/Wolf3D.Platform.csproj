@@ -2,6 +2,7 @@
 
   <ItemGroup>
     <ProjectReference Include="..\Wolf3D.Core\Wolf3D.Core.csproj" />
+    <ProjectReference Include="..\Wolf3D.Assets\Wolf3D.Assets.csproj" />
   </ItemGroup>
 
   <PropertyGroup>
