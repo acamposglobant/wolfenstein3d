@@ -164,6 +164,20 @@ public sealed class AudioArchive
         return new ImfTrack(commands.ToArray(), hasLengthHeader);
     }
 
+    // ---------------- strongly-typed lookups ----------------
+
+    /// <summary>Parses PC speaker SFX by <see cref="SoundName"/>.</summary>
+    public PcSound GetPcSound(SoundName sound) => GetPcSound((int)sound);
+
+    /// <summary>Parses AdLib SFX by <see cref="SoundName"/>.</summary>
+    public AdLibSound GetAdLibSound(SoundName sound) => GetAdLibSound((int)sound);
+
+    /// <summary>Parses digitized sound stub by <see cref="SoundName"/>.</summary>
+    public DigiSound GetDigiSound(SoundName sound) => GetDigiSound((int)sound);
+
+    /// <summary>Parses IMF music track by <see cref="MusicTrack"/>.</summary>
+    public ImfTrack GetMusic(MusicTrack track) => GetImfTrack((int)track);
+
     // ---------------- internals ----------------
 
     private int ValidateBank(int index, int bank)
