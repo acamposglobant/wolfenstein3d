@@ -11,13 +11,13 @@
 | Phase | Name | Total Tasks | Done | In Progress | Todo | % Complete |
 |---|---|---|---|---|---|---|
 | 0 | Preparation & Solution Setup | 4 | 4 | 0 | 0 | 100% |
-| 1 | Binary Asset Pipeline (`Wolf3D.Assets`) | 10 | 4 | 0 | 6 | 40% |
+| 1 | Binary Asset Pipeline (`Wolf3D.Assets`) | 10 | 5 | 0 | 5 | 50% |
 | 2 | Platform Abstraction (`Wolf3D.Platform`) | 8 | 0 | 0 | 8 | 0% |
 | 3 | Software Raycasting Renderer (`Wolf3D.Renderer`) | 8 | 0 | 0 | 8 | 0% |
 | 4 | Gameplay Simulation & AI (`Wolf3D.Simulation`) | 10 | 0 | 0 | 10 | 0% |
 | 5 | Menus, Savegames & Demo Parity (`Wolf3D.App`) | 8 | 0 | 0 | 8 | 0% |
 | 6 | Verification & Hardening | 6 | 0 | 0 | 6 | 0% |
-| **Total** | | **54** | **8** | **0** | **46** | **14.8%** |
+| **Total** | | **54** | **9** | **0** | **45** | **16.7%** |
 
 ---
 
@@ -38,7 +38,7 @@
 | W3D-006 | 1 | RLEW decompression | `WOLFSRC/ID_CA.C` | `Wolf3D.Assets` | `RLEWexpand` round-trips; tag `0xABCD` handled | `feat/W3D-006-rlew-decompression` | #4 | #56 | [x] Done |
 | W3D-007 | 1 | Huffman (VGADICT) decompression | `WOLFSRC/ID_CA.C` | `Wolf3D.Assets` | Huffman tree walk matches `VGAGRAPH` chunk sizes | `feat/W3D-007-huffman-decompression` | #5 | #57 | [x] Done |
 | W3D-008 | 1 | MAPHEAD/GAMEMAPS parser → LevelMap | `WOLFSRC/ID_CA.C` | `Wolf3D.Assets` | All 60 levels load; 3 planes × 64×64 verified | `feat/W3D-008-map-parser` | #6 | #58 | [x] Done |
-| W3D-009 | 1 | VSWAP parser (walls/sprites/sfx) | `WOLFSRC/ID_CA.C` | `Wolf3D.Assets` | 64×64 wall pages + masked sprites extracted; PNG export test | `feat/W3D-009-vswap-parser` | #7 | — | [ ] Todo |
+| W3D-009 | 1 | VSWAP parser (walls/sprites/sfx) | `WOLFSRC/ID_CA.C` | `Wolf3D.Assets` | 64×64 wall pages + masked sprites extracted; PNG export test | `feat/W3D-009-vswap-parser` | #7 | #59 | [x] Done |
 | W3D-010 | 1 | VGAGRAPH parser (fonts, pics, palettes) | `WOLFSRC/ID_CA.C` | `Wolf3D.Assets` | Fonts + GAMEPAL extracted; chunk count matches VGAHEAD | `feat/W3D-010-vgagraph-parser` | #8 | — | [ ] Todo |
 | W3D-011 | 1 | AUDIOT/AUDIOHED parser | `WOLFSRC/ID_CA.C` | `Wolf3D.Assets` | AdLib SFX + IMF music chunks indexed; PC speaker data parsed | `feat/W3D-011-audio-parser` | #9 | — | [ ] Todo |
 | W3D-012 | 1 | Audio header enums (AUDIOWL6.H) | `WOLFSRC/AUDIOWL6.H` | `Wolf3D.Assets` | Sound/music indices match legacy enum values | `feat/W3D-012-audio-enums` | #10 | — | [ ] Todo |
