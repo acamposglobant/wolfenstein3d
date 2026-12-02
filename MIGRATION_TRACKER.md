@@ -11,13 +11,13 @@
 | Phase | Name | Total Tasks | Done | In Progress | Todo | % Complete |
 |---|---|---|---|---|---|---|
 | 0 | Preparation & Solution Setup | 4 | 4 | 0 | 0 | 100% |
-| 1 | Binary Asset Pipeline (`Wolf3D.Assets`) | 10 | 6 | 0 | 4 | 60% |
+| 1 | Binary Asset Pipeline (`Wolf3D.Assets`) | 10 | 7 | 0 | 3 | 70% |
 | 2 | Platform Abstraction (`Wolf3D.Platform`) | 8 | 0 | 0 | 8 | 0% |
 | 3 | Software Raycasting Renderer (`Wolf3D.Renderer`) | 8 | 0 | 0 | 8 | 0% |
 | 4 | Gameplay Simulation & AI (`Wolf3D.Simulation`) | 10 | 0 | 0 | 10 | 0% |
 | 5 | Menus, Savegames & Demo Parity (`Wolf3D.App`) | 8 | 0 | 0 | 8 | 0% |
 | 6 | Verification & Hardening | 6 | 0 | 0 | 6 | 0% |
-| **Total** | | **54** | **10** | **0** | **44** | **18.5%** |
+| **Total** | | **54** | **11** | **0** | **43** | **20.4%** |
 
 ---
 
@@ -40,7 +40,7 @@
 | W3D-008 | 1 | MAPHEAD/GAMEMAPS parser → LevelMap | `WOLFSRC/ID_CA.C` | `Wolf3D.Assets` | All 60 levels load; 3 planes × 64×64 verified | `feat/W3D-008-map-parser` | #6 | #58 | [x] Done |
 | W3D-009 | 1 | VSWAP parser (walls/sprites/sfx) | `WOLFSRC/ID_CA.C` | `Wolf3D.Assets` | 64×64 wall pages + masked sprites extracted; PNG export test | `feat/W3D-009-vswap-parser` | #7 | #59 | [x] Done |
 | W3D-010 | 1 | VGAGRAPH parser (fonts, pics, palettes) | `WOLFSRC/ID_CA.C` | `Wolf3D.Assets` | Fonts + GAMEPAL extracted; chunk count matches VGAHEAD | `feat/W3D-010-vgagraph-parser` | #8 | #60 | [x] Done |
-| W3D-011 | 1 | AUDIOT/AUDIOHED parser | `WOLFSRC/ID_CA.C` | `Wolf3D.Assets` | AdLib SFX + IMF music chunks indexed; PC speaker data parsed | `feat/W3D-011-audio-parser` | #9 | — | [ ] Todo |
+| W3D-011 | 1 | AUDIOT/AUDIOHED parser | `WOLFSRC/ID_CA.C` | `Wolf3D.Assets` | AdLib SFX + IMF music chunks indexed; PC speaker data parsed | `feat/W3D-011-audio-parser` | #9 | #61 | [x] Done |
 | W3D-012 | 1 | Audio header enums (AUDIOWL6.H) | `WOLFSRC/AUDIOWL6.H` | `Wolf3D.Assets` | Sound/music indices match legacy enum values | `feat/W3D-012-audio-enums` | #10 | — | [ ] Todo |
 | W3D-013 | 1 | Graphics header enums (GFXE_WL6.H) | `WOLFSRC/GFXE_WL6.H` | `Wolf3D.Assets` | PIC/Sprite lump indices match legacy constants | `feat/W3D-013-gfx-enums` | #11 | — | [ ] Todo |
 | W3D-014 | 1 | Asset integration tests on real .WL6 data | `WOLFSRC/ID_CA.C` | `Wolf3D.Assets` | Decompressed sizes match headers byte-for-byte (plan §6) | `feat/W3D-014-asset-integration-tests` | #12 | — | [ ] Todo |
