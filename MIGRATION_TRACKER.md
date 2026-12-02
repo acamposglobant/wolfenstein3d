@@ -12,12 +12,12 @@
 |---|---|---|---|---|---|---|
 | 0 | Preparation & Solution Setup | 4 | 4 | 0 | 0 | 100% |
 | 1 | Binary Asset Pipeline (`Wolf3D.Assets`) | 10 | 10 | 0 | 0 | 100% |
-| 2 | Platform Abstraction (`Wolf3D.Platform`) | 8 | 1 | 0 | 7 | 12.5% |
+| 2 | Platform Abstraction (`Wolf3D.Platform`) | 8 | 2 | 0 | 6 | 25% |
 | 3 | Software Raycasting Renderer (`Wolf3D.Renderer`) | 8 | 0 | 0 | 8 | 0% |
 | 4 | Gameplay Simulation & AI (`Wolf3D.Simulation`) | 10 | 0 | 0 | 10 | 0% |
 | 5 | Menus, Savegames & Demo Parity (`Wolf3D.App`) | 8 | 0 | 0 | 8 | 0% |
 | 6 | Verification & Hardening | 6 | 0 | 0 | 6 | 0% |
-| **Total** | | **54** | **15** | **0** | **39** | **27.8%** |
+| **Total** | | **54** | **16** | **0** | **38** | **29.6%** |
 
 ---
 
@@ -50,7 +50,7 @@
 | Task ID | Phase | Title | Legacy Source Ref | Target C# Module | Acceptance Criteria | Branch Name | Issue # | PR # | Status |
 |---|---|---|---|---|---|---|---|---|---|
 | W3D-015 | 2 | Platform interfaces (IVideo/IInput/IAudio) | `WOLFSRC/ID_HEADS.H` | `Wolf3D.Platform` | Interfaces defined; no DOS types leak | `feat/W3D-015-platform-interfaces` | #13 | #66 | [x] Done |
-| W3D-016 | 2 | Indexed 320×200 video + palette | `WOLFSRC/ID_VL.C` | `Wolf3D.Platform.Video` | byte[64000] buffer → RGBA texture; 4:3 aspect | `feat/W3D-016-video-buffer` | #14 | — | [ ] Todo |
+| W3D-016 | 2 | Indexed 320×200 video + palette | `WOLFSRC/ID_VL.C` | `Wolf3D.Platform.Video` | byte[64000] buffer → RGBA texture; 4:3 aspect | `feat/W3D-016-video-buffer` | #14 | #67 | [x] Done |
 | W3D-017 | 2 | Palette fades & flashes | `WOLFSRC/ID_VL.C`, `WL_PLAY.C` | `Wolf3D.Platform.Video` | FadeIn/Out + damage/pickup shifts work | `feat/W3D-017-palette-fades` | #15 | — | [ ] Todo |
 | W3D-018 | 2 | Input mapping (keyboard/mouse/gamepad) | `WOLFSRC/ID_IN.C` | `Wolf3D.Platform.Input` | Virtual scan-code array + mouse delta axes | `feat/W3D-018-input-mapping` | #16 | — | [ ] Todo |
 | W3D-019 | 2 | OPL2 (AdLib) emulator integration | `WOLFSRC/ID_SD.C`, `ID_SD_A.ASM` | `Wolf3D.Platform.Audio` | Nuked/DosBox OPL C# port renders IMF at 700 Hz | `feat/W3D-019-opl2-emulator` | #17 | — | [ ] Todo |
