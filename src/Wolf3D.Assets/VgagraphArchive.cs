@@ -145,6 +145,20 @@ public sealed class VgagraphArchive
     /// <summary>Parses a 768-byte palette chunk.</summary>
     public VgaPalette GetPalette(int chunkIndex) => VgaPalette.Parse(GetRawChunk(chunkIndex));
 
+    // ---------------- strongly-typed lookups ----------------
+
+    /// <summary>
+    /// Decompresses a raw chunk by VGAGRAPH chunk index constant
+    /// (e.g. <see cref="GraphicChunk.StartFont"/> + n, or an ENDART lump).
+    /// </summary>
+    public byte[] GetChunk(int chunkIndex) => GetRawChunk(chunkIndex);
+
+    /// <summary>Parses a font chunk by its VGAGRAPH chunk index constant.</summary>
+    public VgaFont GetFontAt(int chunkIndex) => GetFont(chunkIndex);
+
+    /// <summary>Parses the GAMEPAL palette chunk (last chunk in VGAGRAPH).</summary>
+    public VgaPalette GetGamePalette() => GetPalette(GraphicChunk.NumChunks - 1);
+
     // ---------------- internals ----------------
 
     private ReadOnlySpan<byte> GetCompressedChunk(int index)
