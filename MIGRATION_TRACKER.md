@@ -11,13 +11,13 @@
 | Phase | Name | Total Tasks | Done | In Progress | Todo | % Complete |
 |---|---|---|---|---|---|---|
 | 0 | Preparation & Solution Setup | 4 | 4 | 0 | 0 | 100% |
-| 1 | Binary Asset Pipeline (`Wolf3D.Assets`) | 10 | 1 | 0 | 9 | 10% |
+| 1 | Binary Asset Pipeline (`Wolf3D.Assets`) | 10 | 2 | 0 | 8 | 20% |
 | 2 | Platform Abstraction (`Wolf3D.Platform`) | 8 | 0 | 0 | 8 | 0% |
 | 3 | Software Raycasting Renderer (`Wolf3D.Renderer`) | 8 | 0 | 0 | 8 | 0% |
 | 4 | Gameplay Simulation & AI (`Wolf3D.Simulation`) | 10 | 0 | 0 | 10 | 0% |
 | 5 | Menus, Savegames & Demo Parity (`Wolf3D.App`) | 8 | 0 | 0 | 8 | 0% |
 | 6 | Verification & Hardening | 6 | 0 | 0 | 6 | 0% |
-| **Total** | | **54** | **5** | **0** | **49** | **9.3%** |
+| **Total** | | **54** | **6** | **0** | **48** | **11.1%** |
 
 ---
 
@@ -35,7 +35,7 @@
 | Task ID | Phase | Title | Legacy Source Ref | Target C# Module | Acceptance Criteria | Branch Name | Issue # | PR # | Status |
 |---|---|---|---|---|---|---|---|---|---|
 | W3D-005 | 1 | Carmack decompression | `WOLFSRC/ID_CA.C` | `Wolf3D.Assets` | `CarmackExpand` matches C output on real `MAPHEAD`/`VGAHEAD` data | `feat/W3D-005-carmack-decompression` | #3 | #55 | [x] Done |
-| W3D-006 | 1 | RLEW decompression | `WOLFSRC/ID_CA.C` | `Wolf3D.Assets` | `RLEWexpand` round-trips; tag `0xABCD` handled | `feat/W3D-006-rlew-decompression` | #4 | — | [ ] Todo |
+| W3D-006 | 1 | RLEW decompression | `WOLFSRC/ID_CA.C` | `Wolf3D.Assets` | `RLEWexpand` round-trips; tag `0xABCD` handled | `feat/W3D-006-rlew-decompression` | #4 | #56 | [x] Done |
 | W3D-007 | 1 | Huffman (VGADICT) decompression | `WOLFSRC/ID_CA.C` | `Wolf3D.Assets` | Huffman tree walk matches `VGAGRAPH` chunk sizes | `feat/W3D-007-huffman-decompression` | #5 | — | [ ] Todo |
 | W3D-008 | 1 | MAPHEAD/GAMEMAPS parser → LevelMap | `WOLFSRC/ID_CA.C` | `Wolf3D.Assets` | All 60 levels load; 3 planes × 64×64 verified | `feat/W3D-008-map-parser` | #6 | — | [ ] Todo |
 | W3D-009 | 1 | VSWAP parser (walls/sprites/sfx) | `WOLFSRC/ID_CA.C` | `Wolf3D.Assets` | 64×64 wall pages + masked sprites extracted; PNG export test | `feat/W3D-009-vswap-parser` | #7 | — | [ ] Todo |
