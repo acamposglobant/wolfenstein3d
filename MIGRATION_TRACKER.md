@@ -10,14 +10,14 @@
 
 | Phase | Name | Total Tasks | Done | In Progress | Todo | % Complete |
 |---|---|---|---|---|---|---|
-| 0 | Preparation & Solution Setup | 4 | 2 | 0 | 2 | 50% |
+| 0 | Preparation & Solution Setup | 4 | 3 | 0 | 1 | 75% |
 | 1 | Binary Asset Pipeline (`Wolf3D.Assets`) | 10 | 0 | 0 | 10 | 0% |
 | 2 | Platform Abstraction (`Wolf3D.Platform`) | 8 | 0 | 0 | 8 | 0% |
 | 3 | Software Raycasting Renderer (`Wolf3D.Renderer`) | 8 | 0 | 0 | 8 | 0% |
 | 4 | Gameplay Simulation & AI (`Wolf3D.Simulation`) | 10 | 0 | 0 | 10 | 0% |
 | 5 | Menus, Savegames & Demo Parity (`Wolf3D.App`) | 8 | 0 | 0 | 8 | 0% |
 | 6 | Verification & Hardening | 6 | 0 | 0 | 6 | 0% |
-| **Total** | | **54** | **2** | **0** | **52** | **3.7%** |
+| **Total** | | **54** | **3** | **0** | **51** | **5.6%** |
 
 ---
 
@@ -27,7 +27,7 @@
 |---|---|---|---|---|---|---|---|---|---|
 | W3D-001 | 0 | Solution scaffold (Core + Tests) | — | `Wolf3D.sln` | `dotnet build` + `dotnet test` green; CI workflow present | `feat/W3D-001-solution-scaffold` | — | #1 | [x] Done |
 | W3D-002 | 0 | CI pipeline (build-and-test) | — | `.github/workflows/ci.yml` | CI runs on push/PR to `main`; green on first run | `feat/W3D-001-solution-scaffold` | — | #1 | [x] Done |
-| W3D-003 | 0 | Version flags audit (GOODTIMES/SPEAR/UPLOAD) | `WOLFSRC/VERSION.H` | `Wolf3D.Core` | Documented decision: registered WL6 (`GOODTIMES`) target; constants encoded | `feat/W3D-003-version-flags` | #1 | — | [~] In Progress |
+| W3D-003 | 0 | Version flags audit (GOODTIMES/SPEAR/UPLOAD) | `WOLFSRC/VERSION.H` | `Wolf3D.Core` | Documented decision: registered WL6 (`GOODTIMES`) target; constants encoded | `feat/W3D-003-version-flags` | #1 | #53 | [x] Done |
 | W3D-004 | 0 | Core constants & enums from WL_DEF.H | `WOLFSRC/WL_DEF.H` | `Wolf3D.Core` | All tile/sprite/angle constants ported as `const`/`enum`; unit-tested | `feat/W3D-004-core-constants` | #2 | — | [ ] Todo |
 
 ## Phase 1 — Binary Asset Pipeline
