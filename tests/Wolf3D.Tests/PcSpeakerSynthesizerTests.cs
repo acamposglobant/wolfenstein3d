@@ -53,7 +53,6 @@ public class PcSpeakerSynthesizerTests
             if ((buffer[i - 1] < 0) != (buffer[i] < 0))
                 transitions++;
 
-        double expectedPeriod = sampleRate / (1193181.0 / 6000.0);
         Assert.InRange(transitions, 2 * 198 - 4, 2 * 199 + 4);
 
         // Only two amplitude levels (+amp / -amp)
