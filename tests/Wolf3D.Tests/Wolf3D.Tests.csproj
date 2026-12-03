@@ -24,6 +24,7 @@
     <ProjectReference Include="..\..\src\Wolf3D.Core\Wolf3D.Core.csproj" />
     <ProjectReference Include="..\..\src\Wolf3D.Assets\Wolf3D.Assets.csproj" />
     <ProjectReference Include="..\..\src\Wolf3D.Platform\Wolf3D.Platform.csproj" />
+    <ProjectReference Include="..\..\src\Wolf3D.App\Wolf3D.App.csproj" />
   </ItemGroup>
 
 </Project>

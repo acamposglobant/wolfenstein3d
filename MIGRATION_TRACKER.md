@@ -12,12 +12,12 @@
 |---|---|---|---|---|---|---|
 | 0 | Preparation & Solution Setup | 4 | 4 | 0 | 0 | 100% |
 | 1 | Binary Asset Pipeline (`Wolf3D.Assets`) | 10 | 10 | 0 | 0 | 100% |
-| 2 | Platform Abstraction (`Wolf3D.Platform`) | 8 | 7 | 0 | 1 | 87.5% |
+| 2 | Platform Abstraction (`Wolf3D.Platform`) | 8 | 8 | 0 | 0 | 100% |
 | 3 | Software Raycasting Renderer (`Wolf3D.Renderer`) | 8 | 0 | 0 | 8 | 0% |
 | 4 | Gameplay Simulation & AI (`Wolf3D.Simulation`) | 10 | 0 | 0 | 10 | 0% |
-| 5 | Menus, Savegames & Demo Parity (`Wolf3D.App`) | 8 | 0 | 0 | 8 | 0% |
+| 5 | Menus, Savegames & Demo Parity (`Wolf3D.App`) | 8 | 1 | 0 | 7 | 12.5% |
 | 6 | Verification & Hardening | 6 | 0 | 0 | 6 | 0% |
-| **Total** | | **54** | **21** | **0** | **33** | **38.9%** |
+| **Total** | | **54** | **22** | **0** | **32** | **40.7%** |
 
 ---
 
@@ -56,7 +56,7 @@
 | W3D-019 | 2 | OPL2 (AdLib) emulator integration | `WOLFSRC/ID_SD.C`, `ID_SD_A.ASM` | `Wolf3D.Platform.Audio` | Nuked/DosBox OPL C# port renders IMF at 700 Hz | `feat/W3D-019-opl2-emulator` | #17 | #70 | [x] Done |
 | W3D-020 | 2 | Digitized SFX mixer (7 kHz PCM) | `WOLFSRC/ID_SD.C` | `Wolf3D.Platform.Audio` | VSWAP sfx chunks mixed via DynamicSoundEffectInstance | `feat/W3D-020-sfx-mixer` | #18 | #71 | [x] Done |
 | W3D-021 | 2 | PC speaker emulation | `WOLFSRC/ID_SD.C` | `Wolf3D.Platform.Audio` | Square-wave beeps synthesized | `feat/W3D-021-pc-speaker` | #19 | #72 | [x] Done |
-| W3D-022 | 2 | Title screen + palette fade milestone | `WOLFSRC/WL_MAIN.C` | `Wolf3D.App` | PG-13 + title screens render with fades; theme plays | `feat/W3D-022-title-screen` | #20 | — | [ ] Todo |
+| W3D-022 | 2 | Title screen + palette fade milestone | `WOLFSRC/WL_MAIN.C` | `Wolf3D.App` | PG-13 + title screens render with fades; theme plays | `feat/W3D-022-title-screen` | #20 | #73 | [x] Done |
 
 ## Phase 3 — Software Raycasting Renderer
 
