@@ -45,4 +45,11 @@ public static class GraphicChunk
     public const int LevelEndLumpEnd = 85;
     public const int LatchPicsLumpStart = 91;
     public const int LatchPicsLumpEnd = 134;
+
+    // ---- Title screen pics (GFXV_WL6.H:96-97) ----
+    /// <summary>TITLEPIC chunk index (GFXV_WL6.H:96).</summary>
+    public const int TitlePic = 87;
+
+    /// <summary>PG13PIC chunk index (GFXV_WL6.H:97).</summary>
+    public const int Pg13Pic = 88;
 }
