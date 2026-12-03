@@ -12,12 +12,12 @@
 |---|---|---|---|---|---|---|
 | 0 | Preparation & Solution Setup | 4 | 4 | 0 | 0 | 100% |
 | 1 | Binary Asset Pipeline (`Wolf3D.Assets`) | 10 | 10 | 0 | 0 | 100% |
-| 2 | Platform Abstraction (`Wolf3D.Platform`) | 8 | 5 | 0 | 3 | 62.5% |
+| 2 | Platform Abstraction (`Wolf3D.Platform`) | 8 | 6 | 0 | 2 | 75% |
 | 3 | Software Raycasting Renderer (`Wolf3D.Renderer`) | 8 | 0 | 0 | 8 | 0% |
 | 4 | Gameplay Simulation & AI (`Wolf3D.Simulation`) | 10 | 0 | 0 | 10 | 0% |
 | 5 | Menus, Savegames & Demo Parity (`Wolf3D.App`) | 8 | 0 | 0 | 8 | 0% |
 | 6 | Verification & Hardening | 6 | 0 | 0 | 6 | 0% |
-| **Total** | | **54** | **19** | **0** | **35** | **35.2%** |
+| **Total** | | **54** | **20** | **0** | **34** | **37.0%** |
 
 ---
 
@@ -54,7 +54,7 @@
 | W3D-017 | 2 | Palette fades & flashes | `WOLFSRC/ID_VL.C`, `WL_PLAY.C` | `Wolf3D.Platform.Video` | FadeIn/Out + damage/pickup shifts work | `feat/W3D-017-palette-fades` | #15 | #68 | [x] Done |
 | W3D-018 | 2 | Input mapping (keyboard/mouse/gamepad) | `WOLFSRC/ID_IN.C` | `Wolf3D.Platform.Input` | Virtual scan-code array + mouse delta axes | `feat/W3D-018-input-mapping` | #16 | #69 | [x] Done |
 | W3D-019 | 2 | OPL2 (AdLib) emulator integration | `WOLFSRC/ID_SD.C`, `ID_SD_A.ASM` | `Wolf3D.Platform.Audio` | Nuked/DosBox OPL C# port renders IMF at 700 Hz | `feat/W3D-019-opl2-emulator` | #17 | #70 | [x] Done |
-| W3D-020 | 2 | Digitized SFX mixer (7 kHz PCM) | `WOLFSRC/ID_SD.C` | `Wolf3D.Platform.Audio` | VSWAP sfx chunks mixed via DynamicSoundEffectInstance | `feat/W3D-020-sfx-mixer` | #18 | — | [ ] Todo |
+| W3D-020 | 2 | Digitized SFX mixer (7 kHz PCM) | `WOLFSRC/ID_SD.C` | `Wolf3D.Platform.Audio` | VSWAP sfx chunks mixed via DynamicSoundEffectInstance | `feat/W3D-020-sfx-mixer` | #18 | #71 | [x] Done |
 | W3D-021 | 2 | PC speaker emulation | `WOLFSRC/ID_SD.C` | `Wolf3D.Platform.Audio` | Square-wave beeps synthesized | `feat/W3D-021-pc-speaker` | #19 | — | [ ] Todo |
 | W3D-022 | 2 | Title screen + palette fade milestone | `WOLFSRC/WL_MAIN.C` | `Wolf3D.App` | PG-13 + title screens render with fades; theme plays | `feat/W3D-022-title-screen` | #20 | — | [ ] Todo |
 
